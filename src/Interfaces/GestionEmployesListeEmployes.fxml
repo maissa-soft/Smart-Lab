@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="Content" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Employees.ListeEmployes">
+   <center>
+      <GridPane fx:id="GridContent" style="-fx-background-color: #bfd0d1;" BorderPane.alignment="CENTER">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints maxHeight="100.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="80.0" vgrow="SOMETIMES" />
+            <RowConstraints vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <BorderPane>
+               <center>
+                  <Label text="Gestion Des Employés" BorderPane.alignment="CENTER">
+                     <font>
+                        <Font name="System Bold Italic" size="24.0" />
+                     </font>
+                     <BorderPane.margin>
+                        <Insets top="10.0" />
+                     </BorderPane.margin>
+                  </Label>
+               </center>
+            </BorderPane>
+            <BorderPane GridPane.rowIndex="1">
+               <center>
+                  <HBox BorderPane.alignment="CENTER">
+                     <children>
+                        <Button fx:id="ancientEmp" mnemonicParsing="false" onAction="#ancientEmp" styleClass="back-acceuil" stylesheets="@../Publique/application.css" text="Ancient Employé" />
+                        <Button fx:id="nouveauEmp" mnemonicParsing="false" onAction="#nouveauEmp" styleClass="back-acceuil" stylesheets="@../Publique/application.css" text="Nouveau Employé" />
+                        <Button fx:id="listeEmp" mnemonicParsing="false" onAction="#listeEmp" style="-fx-background-color: #9ab4e2;" text="Liste des Employés" />
+                        <Label fx:id="result" textFill="GREEN">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin>
+                        </Label>
+                     </children>
+                     <BorderPane.margin>
+                        <Insets bottom="5.0" left="10.0" right="5.0" top="5.0" />
+                     </BorderPane.margin>
+                  </HBox>
+               </center>
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin>
+            </BorderPane>
+            <BorderPane fx:id="BorderContentDemandeTest" GridPane.rowIndex="2">
+               <top>
+                  <BorderPane BorderPane.alignment="CENTER">
+                     <left>
+                        <HBox BorderPane.alignment="CENTER">
+                           <children>
+                              <Label text="Recherche :">
+                                 <font>
+                                    <Font name="System Bold" size="15.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </HBox.margin>
+                              </Label>
+                              <TextField fx:id="recherche" maxWidth="300.0" minWidth="300.0" prefWidth="300.0">
+                                 <HBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </HBox.margin>
+                              </TextField>
+                           </children>
+                        </HBox>
+                     </left>
+                  </BorderPane>
+               </top>
+               <center>
+                  <TableView fx:id="tableEmp" maxHeight="300.0" maxWidth="1100.0" style="-fx-background-color: #9ab4e2;" BorderPane.alignment="CENTER">
+                     <columns>
+                        <TableColumn fx:id="id" maxWidth="-1.0" minWidth="95.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Nº employé" />
+                        <TableColumn fx:id="nom" maxWidth="-1.0" minWidth="150.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Nom" />
+                        <TableColumn fx:id="prenom" maxWidth="-1.0" minWidth="150.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Prénom" />
+                        <TableColumn fx:id="type" maxWidth="-1.0" minWidth="100.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Type" />
+                        <TableColumn fx:id="tel" maxWidth="-1.0" minWidth="100.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Tel " />
+                        <TableColumn fx:id="email" maxWidth="-1.0" minWidth="180.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Email " />
+                        <TableColumn fx:id="adresse" maxWidth="175.0" minWidth="150.0" prefWidth="126.0" style="-fx-background-color: #9ab4e2;" text="Adresse" />
+                        <TableColumn fx:id="details" maxWidth="-1.0" minWidth="130.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Détails" />
+                     </columns>
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                     <BorderPane.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </BorderPane.margin>
+                  </TableView>
+               </center>
+            </BorderPane>
+         </children>
+      </GridPane>
+   </center>
+</BorderPane>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="Content" maxHeight="610.0" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Stock.GestionStock">
+   <center>
+      <GridPane fx:id="GridContent" maxHeight="460.0" minHeight="460.0" prefHeight="460.0" style="-fx-background-color: #bfd0d1;" BorderPane.alignment="CENTER">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints maxHeight="35.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="50.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="450.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <BorderPane maxHeight="35.0">
+               <center>
+                  <Label text="Gestion Des Stocks" BorderPane.alignment="CENTER">
+                     <font>
+                        <Font name="System Bold Italic" size="24.0" />
+                     </font>
+                     <BorderPane.margin>
+                        <Insets top="10.0" />
+                     </BorderPane.margin>
+                  </Label>
+               </center>
+            </BorderPane>
+            <BorderPane maxHeight="30.0" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin>
+               <left>
+                  <HBox maxHeight="20.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <MenuButton fx:id="produitsEtConsomables" mnemonicParsing="false" onAction="#produitsEtConsomables" style="-fx-background-color: #9ab4e2;" text="Produits &amp; Consommables" />
+                        <Button fx:id="ParcAuto" mnemonicParsing="false" onAction="#ParcAuto" styleClass="back-acceuil" stylesheets="@../Publique/application.css" text="Parc Auto" />
+                        <Label fx:id="result" textFill="GREEN">
+                           <font>
+                              <Font name="System Bold" size="13.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <BorderPane.margin>
+                        <Insets bottom="5.0" left="10.0" right="5.0" top="5.0" />
+                     </BorderPane.margin>
+                  </HBox>
+               </left>
+               <right>
+                  <HBox BorderPane.alignment="CENTER">
+                     <children>
+                        <Label text="Entrer le code de produit :">
+                           <HBox.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </HBox.margin>
+                        </Label>
+                        <TextField fx:id="code" maxWidth="200.0">
+                           <HBox.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </HBox.margin>
+                        </TextField>
+                        <Label text="Entrer la quantité :">
+                           <HBox.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </HBox.margin>
+                        </Label>
+                        <TextField fx:id="quantity" maxWidth="50.0">
+                           <HBox.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </HBox.margin>
+                        </TextField>
+                        <Button fx:id="consommer" mnemonicParsing="false" onAction="#Consommer" styleClass="back-acceuil" stylesheets="@../Publique/application.css" text="Consommer">
+                           <HBox.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children>
+                  </HBox>
+               </right>
+            </BorderPane>
+            <BorderPane fx:id="BorderContentDemandeTest" maxHeight="450.0" GridPane.rowIndex="2">
+               <top>
+                  <Label fx:id="type" BorderPane.alignment="TOP_LEFT">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                     <BorderPane.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </BorderPane.margin>
+                  </Label>
+               </top>
+            </BorderPane>
+         </children>
+      </GridPane>
+   </center>
+</BorderPane>

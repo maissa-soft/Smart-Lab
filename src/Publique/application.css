@@ -1,0 +1,67 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+.parent{ -fx-background-color: lightblue ; }
+.back-acceuil{
+	-fx-background-image: url('index.jpg');
+	/*-fx-background-repeat: repeat-y;*/
+}
+.back-box1{ -fx-background-image: url('lab.jpg');
+	-fx-background-repeat: no-repeat; 
+	-fx-background-position: center center;
+}
+.btnAccueil{
+	-fx-background-color:#000;
+	-fx-border-color: #9ab4e2;
+	-fx-background-radius:25px;
+	-fx-alignment: center ;
+	-fx-padding:5px;
+}
+
+.button { -fx-background-color : #255D7B; -fx-text-fill : #e7e5e5;}
+.button:hover { -fx-background-color : #00bed4; }
+.button:pressed { -fx-background-color : #003a41; }
+
+.back-box2{ -fx-background-image: url('lab2.jpg');}
+.back-box3{ -fx-background-image: url('lab3.jpg');}
+.back-box4{ -fx-background-image: url('lab4.jpg');}
+.trans-btn-white-border{
+	-fx-background-color: transparent ;
+	-fx-background-radius: 5px;
+	-fx-border-color: #cccccc;
+	-fx-border-radius: 5px;
+	-fx-border-width: 1px;
+	-fx-text-fill: whitesmoke ;
+}
+.fermer{ -fx-background-image: url("22113.png"); }
+.btnParam{
+	-fx-background-image: url('gear-removebg-preview.png');
+	-fx-background-repeat: no-repeat; 
+	-fx-background-size: 50 50; 
+	-fx-background-position: center center;}
+.btnDec{
+	-fx-background-image: url('déconnexion.png');
+	-fx-background-repeat: no-repeat; 
+	-fx-background-size: 50 50; 
+	-fx-background-position: center center;}
+.white-pane{
+	-fx-background-image: url("/images/Capture.png");
+	-fx-background-size: 319 450;
+	-fx-background-position: center center;
+	-fx-background-color: #FFFFFF;
+}
+.tf_box{
+	-fx-background-color: transparent ;
+	-fx-border-color: #DEDEE4;
+	-fx-border-width: 0px 0px 1px 0px;
+}
+.tf{
+	-fx-background-color: transparent ;
+	-fx-prompt-text-fill: #2C2C2C;
+}
+.pink-btn{
+	-fx-background-color: #006d7a/*#C5304D*/;
+	-fx-background-radius: 5px;
+	-fx-text-fill: #FFFFFF;
+}
+.btn{
+	-fx-alignment: center ;
+}

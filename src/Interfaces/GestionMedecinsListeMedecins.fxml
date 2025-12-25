@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+
+<BorderPane fx:id="Content" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Medecins.ListeMedecins">
+   <center>
+      <GridPane fx:id="GridContent" style="-fx-background-color: #bfd0d1;" BorderPane.alignment="CENTER">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints maxHeight="100.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="100.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="100.0" vgrow="SOMETIMES" />
+            <RowConstraints vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <TableView fx:id="tableMed" maxHeight="300.0" maxWidth="1100.0" style="-fx-background-color: #9ab4e2;" GridPane.rowIndex="3">
+               <columns>
+                  <TableColumn fx:id="id" maxWidth="-1.0" minWidth="95.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Nº Médecin" />
+                  <TableColumn fx:id="nom" maxWidth="-1.0" minWidth="150.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Nom" />
+                  <TableColumn fx:id="prenom" maxWidth="-1.0" minWidth="120.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Prénom" />
+                  <TableColumn fx:id="spesiality" maxWidth="-1.0" minWidth="150.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Spécialité" />
+                  <TableColumn fx:id="tel" maxWidth="-1.0" minWidth="120.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Tel cabinet" />
+                  <TableColumn fx:id="email" maxWidth="-1.0" minWidth="180.0" prefWidth="-1.0" style="-fx-background-color: #9ab4e2;" text="Email cabinet" />
+                  <TableColumn fx:id="adresse" maxWidth="175.0" minWidth="120.0" prefWidth="126.0" style="-fx-background-color: #9ab4e2;" text="Adresse cabinet" />
+                  <TableColumn fx:id="details" maxWidth="100.0" minWidth="100.0" prefWidth="100.0" style="-fx-background-color: #9ab4e2;" text="Détails" />
+               </columns>
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+            </TableView>
+            <GridPane GridPane.rowIndex="2">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="100.0" minWidth="100.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="1100.0" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints maxHeight="100.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <Label text="Recherche">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                     <GridPane.margin>
+                        <Insets bottom="10.0" left="15.0" right="10.0" top="10.0" />
+                     </GridPane.margin>
+                  </Label>
+                  <TextField fx:id="recherche" GridPane.columnIndex="1">
+                     <GridPane.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </GridPane.margin>
+                  </TextField>
+               </children>
+            </GridPane>
+            <BorderPane maxHeight="100.0" GridPane.rowIndex="1">
+               <top>
+                  <GridPane style="-fx-background-color: #bfd0d1;" BorderPane.alignment="CENTER">
+                     <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" />
+                        <ColumnConstraints hgrow="SOMETIMES" />
+                        <ColumnConstraints hgrow="SOMETIMES" />
+                     </columnConstraints>
+                     <rowConstraints>
+                        <RowConstraints valignment="CENTER" vgrow="SOMETIMES" />
+                        <RowConstraints vgrow="SOMETIMES" />
+                     </rowConstraints>
+                     <children>
+                        <RadioButton fx:id="AncienMed" mnemonicParsing="false" onAction="#RadioSelected" selected="true" text="Ancien médecin">
+                           <GridPane.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </GridPane.margin>
+                           <toggleGroup>
+                              <ToggleGroup fx:id="ExistanceMed" />
+                           </toggleGroup>
+                        </RadioButton>
+                        <RadioButton fx:id="NouveauMed" mnemonicParsing="false" onAction="#RadioSelected" text="Nouveau médecin" toggleGroup="$ExistanceMed" GridPane.columnIndex="1">
+                           <GridPane.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </GridPane.margin>
+                        </RadioButton>
+                        <RadioButton fx:id="ListeMeds" mnemonicParsing="false" onAction="#RadioSelected" selected="true" text="Liste médecins" toggleGroup="$ExistanceMed" GridPane.columnIndex="2">
+                           <GridPane.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </GridPane.margin>
+                        </RadioButton>
+                     </children>
+                  </GridPane>
+               </top>
+            </BorderPane>
+            <BorderPane>
+               <top>
+                  <Label text="Gestion Médecins" BorderPane.alignment="CENTER">
+                     <font>
+                        <Font name="System Bold Italic" size="24.0" />
+                     </font>
+                  </Label>
+               </top>
+            </BorderPane>
+         </children>
+      </GridPane>
+   </center>
+</BorderPane>

@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="BorderContent" minHeight="650.0" minWidth="800.0" prefHeight="700.0" prefWidth="800.0" style="-fx-background-color: #bfd0d1;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Accueil">
+   <top>
+      <BorderPane prefHeight="175.0" prefWidth="700.0" BorderPane.alignment="CENTER">
+         <top>
+            <VBox prefHeight="26.0" prefWidth="700.0" BorderPane.alignment="CENTER">
+               <children>
+                  <MenuBar fx:id="Menu" style="-fx-background-color: #006d7a;">
+                     <menus>
+                        <Menu fx:id="Bienvenue" mnemonicParsing="false" text="Bienvenue &quot;Nom d'Utilisateur&quot;" />
+                        <Menu mnemonicParsing="false" text="réglage du système">
+                           <items>
+                              <MenuItem mnemonicParsing="false" text="Delete" />
+                              <SeparatorMenuItem mnemonicParsing="false" />
+                              <MenuItem mnemonicParsing="false" text="Unselect All" />
+                           </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Menu">
+                           <items>
+                              <MenuItem mnemonicParsing="false" text="About MyHelloApp" />
+                           </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Aide" />
+                        <Menu mnemonicParsing="false" text="Déconnexion">
+                           <items>
+                              <MenuItem fx:id="DeconnexionMenu" mnemonicParsing="false" onAction="#DeconnexionMenu" text="Déconnecter" />
+                           </items></Menu>
+                     </menus>
+                  </MenuBar>
+               </children>
+            </VBox>
+         </top>
+         <bottom>
+            <HBox prefHeight="29.0" prefWidth="700.0" style="-fx-background-color: #006d7a;" BorderPane.alignment="CENTER" />
+         </bottom>
+         <center>
+            <HBox styleClass="back-acceuil" stylesheets="@../Publique/application.css" BorderPane.alignment="CENTER">
+               <children>
+                  <Label alignment="BOTTOM_LEFT" nodeOrientation="LEFT_TO_RIGHT" text="Meissa-Lab" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="30.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets bottom="50.0" left="50.0" right="50.0" top="30.0" />
+                     </HBox.margin>
+                  </Label>
+               </children>
+            </HBox>
+         </center>
+      </BorderPane>
+   </top>
+   <left>
+      <VBox fx:id="كثىع" style="-fx-background-color: #006d7a;" BorderPane.alignment="CENTER">
+         <children>
+            <HBox fx:id="h_accueil" alignment="TOP_CENTER" prefHeight="34.0" prefWidth="263.0">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/images-removebg-preview.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="Accueil" mnemonicParsing="false" onAction="#Accueil" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Accueil" textFill="WHITE" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_patient" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/28461.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionPatients" mnemonicParsing="false" onAction="#GestionPatients" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Patients" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font></Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_medecin" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/images-removebg-preview(1).png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionMedecins" mnemonicParsing="false" onAction="#GestionMedecins" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Médecins" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_tests" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/tube-de-sang.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionTestsEtEchantillons" mnemonicParsing="false" onAction="#GestionTestsEtEchantillons" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Tests et Types Echantillons" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_demendes" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/tester.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionDemandesTest" mnemonicParsing="false" onAction="#GestionDemandesTest" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Demandes Test" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_resultats" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/laboratoire.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionResultats" mnemonicParsing="false" onAction="#GestionResultats" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Résultats" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_equipements" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/37191.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionEquipements" mnemonicParsing="false" onAction="#GestionEquipements" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Equipements" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_employes" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/biochimiste.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionEmployes" mnemonicParsing="false" onAction="#GestionEmployes" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Employés" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_stock" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/index-removebg-preview.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="GestionStock" mnemonicParsing="false" onAction="#GestionStock" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Gestion Stock" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_stat" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/42358.png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="TableauDeBord" mnemonicParsing="false" onAction="#TableauDeBord" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Tableau de Bord" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+            <HBox fx:id="h_echange" alignment="TOP_CENTER">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <BorderPane prefHeight="15.0" prefWidth="240.0">
+                     <left>
+                        <ImageView fitHeight="23.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+                           <image>
+                              <Image url="@../Publique/images-removebg-preview(2).png" />
+                           </image>
+                        </ImageView>
+                     </left>
+                     <center>
+                        <Button fx:id="EchangeDeDonnées" mnemonicParsing="false" onAction="#EchangeDeDonnées" styleClass="pink-btn" stylesheets="@../Publique/application.css" text="Echange de données" BorderPane.alignment="TOP_LEFT">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </center>
+                  </BorderPane>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </left>
+   <bottom>
+      <BorderPane style="-fx-background-color: #006d7a;" BorderPane.alignment="CENTER">
+         <left>
+            <HBox BorderPane.alignment="CENTER">
+               <children>
+                  <Label alignment="BOTTOM_LEFT" nodeOrientation="LEFT_TO_RIGHT" text="Smart-Ino © 2022/2023 | Smart-Ino.com" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="11.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </HBox.margin>
+                  </Label>
+               </children>
+            </HBox>
+         </left>
+         <right>
+            <Label alignment="BOTTOM_LEFT" nodeOrientation="LEFT_TO_RIGHT" prefHeight="3.0" prefWidth="54.0" text="Smart-Lab" textAlignment="CENTER" textFill="WHITE" BorderPane.alignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="11.0" />
+               </font>
+               <BorderPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </BorderPane.margin>
+            </Label>
+         </right>
+      </BorderPane>
+   </bottom>
+</BorderPane>

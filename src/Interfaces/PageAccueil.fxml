@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane style="-fx-background-color: #9ab4e2;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.Accueil">
+   <top>
+      <HBox prefHeight="400.0" prefWidth="200.0" style="-fx-border-color: #fff;" styleClass="back-box1" stylesheets="@../Publique/application.css" BorderPane.alignment="CENTER" />
+   </top>
+   <center>
+      <GridPane maxHeight="80.0" prefHeight="100.0" style="-fx-background-color: #9ab4e2;" BorderPane.alignment="CENTER">
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+            <ColumnConstraints hgrow="SOMETIMES" />
+          <ColumnConstraints hgrow="SOMETIMES" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button mnemonicParsing="false" prefHeight="90.0" prefWidth="70.0" style="-fx-background-color: #9ab4e2; -fx-border-color: #fff;" styleClass="btnParam" stylesheets="@../Publique/application.css">
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin></Button>
+            <Button fx:id="Deconnexion" mnemonicParsing="false" onAction="#Deconnexion" prefHeight="90.0" prefWidth="70.0" style="-fx-background-color: #9ab4e2; -fx-border-color: #fff;" styleClass="btnDec" stylesheets="@../Publique/application.css" GridPane.columnIndex="7">
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin></Button>
+            <VBox styleClass="btnAccueil" stylesheets="@../Publique/application.css" GridPane.columnIndex="1">
+               <children>
+                  <Button fx:id="AnalysesPageAcceuil" mnemonicParsing="false" stylesheets="@../Publique/application.css" text="Analyses">
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+            <VBox styleClass="btnAccueil" stylesheets="@../Publique/application.css" GridPane.columnIndex="4">
+               <children>
+                  <Button fx:id="GestionResultsPageAcceuil" mnemonicParsing="false" stylesheets="@../Publique/application.css" text="Gestion Résultats">
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+            <VBox styleClass="btnAccueil" stylesheets="@../Publique/application.css" GridPane.columnIndex="3">
+               <children>
+                  <Button fx:id="DemandesTestsPageAcceuil" mnemonicParsing="false" stylesheets="@../Publique/application.css" text="Demandes Tests">
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+            <VBox styleClass="btnAccueil" stylesheets="@../Publique/application.css" GridPane.columnIndex="2">
+               <children>
+                  <Button fx:id="GestionPatientsPageAcceuil" mnemonicParsing="false" stylesheets="@../Publique/application.css" text="Gestion Patients">
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+            <VBox styleClass="btnAccueil" stylesheets="@../Publique/application.css" GridPane.columnIndex="5">
+               <children>
+                  <Button fx:id="GestionEmployesPageAcceuil" mnemonicParsing="false" stylesheets="@../Publique/application.css" text="Gestion employés">
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+            <VBox styleClass="btnAccueil" stylesheets="@../Publique/application.css" GridPane.columnIndex="6">
+               <children>
+                  <Button fx:id="StatistiquePageAcceuil" mnemonicParsing="false" stylesheets="@../Publique/application.css" text="Statistiques">
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+         </children>
+      </GridPane>
+   </center>
+</BorderPane>

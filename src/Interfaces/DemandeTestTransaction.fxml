@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="Content" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.DemandeTests.DemandeTests">
+   <center>
+      <GridPane fx:id="GridContent" style="-fx-background-color: #bfd0d1;" BorderPane.alignment="CENTER">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints maxHeight="50.0" minHeight="50.0" prefHeight="50.0" vgrow="SOMETIMES" />
+            <RowConstraints vgrow="SOMETIMES" />
+            <RowConstraints vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <BorderPane>
+               <center>
+                  <Label text="Gestion Demandes Tests" BorderPane.alignment="CENTER">
+                     <font>
+                        <Font name="System Bold Italic" size="24.0" />
+                     </font>
+                     <BorderPane.margin>
+                        <Insets top="10.0" />
+                     </BorderPane.margin>
+                  </Label>
+               </center>
+            </BorderPane>
+            <BorderPane maxHeight="55.0" minHeight="55.0" prefHeight="55.0" GridPane.rowIndex="1">
+               <center>
+                  <HBox BorderPane.alignment="CENTER">
+                     <children>
+                        <Button fx:id="InfoPatient" mnemonicParsing="false" styleClass="back-acceuil" stylesheets="@../Publique/application.css" text="Information patient" />
+                        <Button fx:id="InfoMedecin" mnemonicParsing="false" styleClass="back-acceuil" stylesheets="@../Publique/application.css" text="Information médecin" />
+                        <Button fx:id="InfoEchantillon" mnemonicParsing="false" styleClass="back-acceuil" stylesheets="@../Publique/application.css" text="Information tests" />
+                        <Button fx:id="InfoCategorie" mnemonicParsing="false" style="-fx-background-color: #9ab4e2;" text="Information transaction" />
+                     </children>
+                     <BorderPane.margin>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </BorderPane.margin>
+                  </HBox>
+               </center>
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin>
+               <right>
+                  <Button fx:id="listeDemandes" mnemonicParsing="false" onAction="#ListeDemandes" stylesheets="@../Publique/application.css" text="Liste demandes tests" BorderPane.alignment="CENTER">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                     </padding>
+                  </Button>
+               </right>
+            </BorderPane>
+            <BorderPane fx:id="BorderContentDemandeTest" GridPane.rowIndex="2">
+               <bottom>
+                  <BorderPane maxHeight="40.0" minHeight="40.0" prefHeight="40.0" BorderPane.alignment="CENTER">
+                     <center>
+                        <HBox maxWidth="200.0" minWidth="200.0" prefHeight="45.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                           <children>
+                              <Button fx:id="precedentTransaction" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" onAction="#precedent" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: red;" stylesheets="@../Publique/application.css" text="Précédent">
+                                 <HBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Button fx:id="suivantTransaction" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" onAction="#suivant" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: green;" stylesheets="@../Publique/application.css" text="Confirmer">
+                                 <HBox.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </HBox.margin>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </center>
+                  </BorderPane>
+               </bottom>
+               <top>
+                  <Label text="Détails de la demande" BorderPane.alignment="CENTER">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+               </top>
+               <center>
+                  <GridPane BorderPane.alignment="CENTER">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints vgrow="SOMETIMES" />
+                      <RowConstraints vgrow="SOMETIMES" />
+                        <RowConstraints vgrow="SOMETIMES" />
+                        <RowConstraints maxHeight="30.0" minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                      <RowConstraints vgrow="SOMETIMES" />
+                        <RowConstraints vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <BorderPane>
+                           <GridPane.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </GridPane.margin>
+                           <left>
+                              <HBox BorderPane.alignment="CENTER">
+                                 <children>
+                                    <Label text="Information patient :" />
+                                    <Label fx:id="labelPatient">
+                                       <font>
+                                          <Font name="System Bold" size="13.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                           </left>
+                        </BorderPane>
+                        <BorderPane GridPane.rowIndex="1">
+                           <GridPane.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </GridPane.margin>
+                           <left>
+                              <HBox BorderPane.alignment="CENTER">
+                                 <children>
+                                    <Label text="Information Médecin :" />
+                                    <Label fx:id="labelMedecin">
+                                       <font>
+                                          <Font name="System Bold" size="13.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                           </left>
+                        </BorderPane>
+                        <BorderPane prefHeight="241.0" prefWidth="641.0" GridPane.rowIndex="4">
+                           <GridPane.margin>
+                              <Insets />
+                           </GridPane.margin>
+                           <center>
+                              <TableView fx:id="demandeTest" maxWidth="700.0" prefHeight="200.0" BorderPane.alignment="CENTER">
+                                <columns>
+                                  <TableColumn fx:id="testDemande" maxWidth="150.0" prefWidth="142.0" text="Test" />
+                                  <TableColumn fx:id="aliasDemande" maxWidth="70.0" prefWidth="67.0" text="Alias" />
+                                    <TableColumn fx:id="categorieDemande" maxWidth="200.0" prefWidth="120.0" text="Catégorie" />
+                                    <TableColumn fx:id="typeRecipientDemande" maxWidth="200.0" prefWidth="127.0" text="Type récipient" />
+                                    <TableColumn fx:id="typeEchantillonDemande" maxWidth="120.0" prefWidth="109.0" text="Type échantillon" />
+                                    <TableColumn fx:id="prixDemande" maxWidth="80.0" prefWidth="75.0" text="Prix-TH" />
+                                </columns>
+                                 <BorderPane.margin>
+                                    <Insets />
+                                 </BorderPane.margin>
+                              </TableView>
+                           </center>
+                           <top>
+                              <Label text="La liste des tests à efféctuer" BorderPane.alignment="CENTER">
+                                 <font>
+                                    <Font name="System Bold Italic" size="15.0" />
+                                 </font>
+                                 <BorderPane.margin>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                 </BorderPane.margin>
+                              </Label>
+                           </top>
+                        </BorderPane>
+                        <BorderPane GridPane.rowIndex="5">
+                           <GridPane.margin>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </GridPane.margin>
+                           <left>
+                              <HBox BorderPane.alignment="CENTER">
+                                 <children>
+                                    <Label text="Totale prix-TH (DZD) :" />
+                                    <Label fx:id="prixTotale">
+                                       <font>
+                                          <Font name="System Bold" size="13.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                           </left>
+                        </BorderPane>
+                        <BorderPane GridPane.rowIndex="2">
+                           <left>
+                              <HBox BorderPane.alignment="CENTER">
+                                 <children>
+                                    <Label text="Sélectionner la priorité de test : ">
+                                       <HBox.margin>
+                                          <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                       </HBox.margin>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                           </left>
+                           <center>
+                              <HBox BorderPane.alignment="CENTER">
+                                 <children>
+                                    <RadioButton fx:id="Urgent" mnemonicParsing="false" text="Urgent">
+                                       <HBox.margin>
+                                          <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                       </HBox.margin>
+                                       <toggleGroup>
+                                          <ToggleGroup fx:id="radioPriorite" />
+                                       </toggleGroup>
+                                    </RadioButton>
+                                    <RadioButton fx:id="Normal" mnemonicParsing="false" selected="true" text="Normal" toggleGroup="$radioPriorite">
+                                       <HBox.margin>
+                                          <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                       </HBox.margin>
+                                    </RadioButton>
+                                 </children>
+                              </HBox>
+                           </center>
+                        </BorderPane>
+                        <BorderPane prefHeight="200.0" prefWidth="200.0" GridPane.rowIndex="3">
+                           <left>
+                              <HBox prefHeight="100.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                                 <children>
+                                    <Label text="Transfère de données (200 DA) :">
+                                       <HBox.margin>
+                                          <Insets bottom="5.0" left="10.0" right="5.0" top="5.0" />
+                                       </HBox.margin>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                           </left>
+                           <center>
+                              <HBox BorderPane.alignment="CENTER">
+                                 <children>
+                                    <RadioButton fx:id="oui" mnemonicParsing="false" onAction="#transfertDonnees" text="Oui">
+                                       <HBox.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </HBox.margin>
+                                       <toggleGroup>
+                                          <ToggleGroup fx:id="radioTransfert" />
+                                       </toggleGroup>
+                                    </RadioButton>
+                                    <RadioButton fx:id="non" mnemonicParsing="false" onAction="#transfertDonnees" selected="true" text="Non" toggleGroup="$radioTransfert">
+                                       <HBox.margin>
+                                          <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                       </HBox.margin>
+                                    </RadioButton>
+                                 </children>
+                              </HBox>
+                           </center>
+                        </BorderPane>
+                     </children>
+                  </GridPane>
+               </center>
+            </BorderPane>
+         </children>
+      </GridPane>
+   </center>
+</BorderPane>
